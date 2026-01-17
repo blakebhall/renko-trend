@@ -1,0 +1,5 @@
+package com.rabbitholecapital.renkotrend.model;
+
+public enum TradeStatus {
+    DETECTED, INVALIDATED, PENDING_OPEN, OPEN, PENDING_CLOSE, CLOSED, CLOSED_STOP_LOSS, CANCELLED, CANCELLED_SECOND_FVG, BLOCKED, RETESTED, CLOSED_END_OF_DAY;
+}
